@@ -1,12 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, inital-scale=1.0">
-    <title>Мой тестовый сайт</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Академия Успешного Успеха</title>
+    <!-- Подключаем современный шрифт Montserrat -->
+    <link href="https://googleapis.com" rel="stylesheet">
+    <!-- Подключаем наши стили -->
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h>Мой первый сайт на GitHub Pages</h>
-    <p>Тут какой-то текст</p>
+
+    <!-- Шапка сайта -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">💎 SUCCESS.PRO</div>
+            <a href="#calc" class="btn-small">Купить воздух</a>
+        </div>
+    </header>
+
+    <!-- Главный экран -->
+    <section class="hero">
+        <div class="container">
+            <div class="badge">🔥 Ограниченный поток • Осталось 2 места</div>
+            <h1>Научим продавать воздух <span class="gold-text">и не краснеть</span></h1>
+            <p class="subtitle">Закрытый клуб для тех, кто устал работать на заводе и готов войти в поток изобилия прямо с дивана.</p>
+            
+            <!-- Плашка с таймером -->
+            <div class="timer-box">
+                <span>Скидка 99% сгорит через:</span>
+                <strong id="timer">05:00</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Сетка с интерактивными карточками -->
+    <section class="cards-section" id="calc">
+        <div class="container grid">
+            
+            <!-- Карточка 1: Генератор -->
+            <div class="card">
+                <h2>🧠 Генератор прогрева</h2>
+                <p class="card-desc">Нажми на кнопку, чтобы получить случайную мудрость от наших миллионеров из Дубая.</p>
+                <div class="quote-box">
+                    <p id="quote-text">Нажми на кнопку ниже, чтобы зарядиться энергией денег...</p>
+                </div>
+                <button id="quote-btn" class="btn-primary">Получить инсайт</button>
+            </div>
+
+            <!-- Карточка 2: Калькулятор -->
+            <div class="card">
+                <h2>💸 Калькулятор изобилия</h2>
+                <p class="card-desc">Узнай, сколько миллионов ты теряешь каждый день, пока не купил наш базовый тариф.</p>
+                <div class="input-group">
+                    <label for="hours-input">Сколько часов в день готов лежать?</label>
+                    <input type="number" id="hours-input" placeholder="Например, 3" min="1" max="24">
+                </div>
+                <button id="calc-btn" class="btn-primary">Рассчитать доход</button>
+                <p id="profit-result" class="result-text"></p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Пародийный проект от MrBebris. Все совпадения с реальными курсами случайны.</p>
+        </div>
+    </footer>
+
+    <!-- Подключаем логику -->
+    <script src="script.js"></script>
 </body>
 </html>

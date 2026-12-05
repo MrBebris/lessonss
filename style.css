@@ -1,0 +1,248 @@
+/* Базовые настройки и сброс отступов */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #0b0f19; /* Глубокий тёмный фон */
+    color: #f3f4f6;
+    line-height: 1.6;
+}
+
+/* Ограничитель ширины по центру экрана */
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Шапка */
+.header {
+    padding: 20px 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background-color: rgba(11, 15, 25, 0.8);
+    backdrop-filter: blur(10px);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: 800;
+    font-size: 20px;
+    letter-spacing: 1px;
+    color: #fbbf24;
+}
+
+.btn-small {
+    text-decoration: none;
+    color: #0b0f19;
+    background-color: #fbbf24;
+    padding: 8px 18px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s ease;
+}
+
+.btn-small:hover {
+    background-color: #f59e0b;
+    transform: translateY(-2px);
+}
+
+/* Главный экран */
+.hero {
+    text-align: center;
+    padding: 80px 0 60px;
+}
+
+.badge {
+    display: inline-block;
+    background: rgba(251, 191, 36, 0.15);
+    color: #fbbf24;
+    padding: 6px 16px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+    border: 1px solid rgba(251, 191, 36, 0.3);
+}
+
+h1 {
+    font-size: 46px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.gold-text {
+    background: linear-gradient(90deg, #fbbf24, #f59e0b);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #9ca3af;
+    max-width: 650px;
+    margin: 0 auto 35px;
+}
+
+/* Плашка с таймером */
+.timer-box {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: #161d2f;
+    padding: 15px 30px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-size: 16px;
+}
+
+.timer-box strong {
+    font-size: 24px;
+    color: #ef4444;
+    font-weight: 800;
+}
+
+/* Сетка карточек */
+.cards-section {
+    padding: 40px 0 80px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Две карточки в ряд */
+    gap: 30px;
+}
+
+/* Стиль самой карточки */
+.card {
+    background: #161d2f;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(251, 191, 36, 0.4);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.card-desc {
+    color: #9ca3af;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Окно для цитаты */
+.quote-box {
+    background: #0b0f19;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 4px solid #fbbf24;
+    margin-bottom: 25px;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    font-style: italic;
+}
+
+/* Поле ввода в калькуляторе */
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    color: #9ca3af;
+    margin-bottom: 8px;
+}
+
+input[type="number"] {
+    width: 100%;
+    padding: 14px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: #0b0f19;
+    color: #ffffff;
+    font-size: 16px;
+    font-family: inherit;
+    outline: none;
+}
+
+input[type="number"]:focus {
+    border-color: #fbbf24;
+}
+
+/* Главные кнопки */
+.btn-primary {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #fbbf24, #f59e0b);
+    color: #0b0f19;
+    font-size: 16px;
+    font-weight: 800;
+    font-family: inherit;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-primary:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+.result-text {
+    margin-top: 15px;
+    font-weight: 600;
+    color: #34d399;
+    text-align: center;
+    min-height: 24px;
+}
+
+/* Подвал */
+.footer {
+    text-align: center;
+    padding: 30px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* Адаптация под телефоны (экраны меньше 768px) */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 32px;
+    }
+    .grid {
+        grid-template-columns: 1fr; /* Карточки встают друг под другом */
+    }
+    .hero {
+        padding: 50px 0 40px;
+    }
+}
